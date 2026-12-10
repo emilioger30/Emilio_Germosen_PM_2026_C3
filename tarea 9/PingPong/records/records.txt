@@ -1,0 +1,8 @@
+# PingPong records v1
+pvp_p1_wins=0
+pvp_p2_wins=0
+human_vs_ai_wins=0
+ai_wins=0
+matches_played=0
+total_points_p1=0
+total_points_p2=0

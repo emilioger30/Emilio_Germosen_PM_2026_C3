@@ -1,0 +1,16 @@
+﻿schema: spec-driven
+
+context: |
+  Proyecto: juego de ajedrez completo en C (C11) con interfaz TUI usando PDCurses.
+  Compilador objetivo: GCC (MinGW) en Windows. IDE destino: Code::Blocks.
+  Toda la documentación y los artefactos deben estar en español.
+  Restricciones clave: sin SDL/Raylib/GTK; separar lógica de interfaz; sin movimientos ilegales;
+  soportar todas las reglas oficiales (enroque, captura al paso, promoción, ahogado,
+  triple repetición, 50 movimientos, material insuficiente).
+  La IA debe usar Minimax con poda Alfa-Beta y 3 niveles de dificultad.
+
+rules:
+  proposal:
+    - Incluir objetivos, alcance, fuera de alcance y criterios de aceptación.
+  tasks:
+    - Tareas pequeñas y verificables, con estado claro.

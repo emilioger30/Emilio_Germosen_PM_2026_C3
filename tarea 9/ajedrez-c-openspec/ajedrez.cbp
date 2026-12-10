@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Ajedrez C TUI" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/ajedrez" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-std=c11" />
+					<Add option="-Wall" />
+					<Add option="-Wextra" />
+					<Add option="-pedantic" />
+					<Add directory="src" />
+					<!-- Ajusta esta ruta a tu instalacion de PDCurses -->
+					<Add directory="C:/pdcurses" />
+					<Add directory="C:/pdcurses/include" />
+				</Compiler>
+				<Linker>
+					<Add library="pdcurses" />
+					<!-- Ajusta esta ruta a tu instalacion de PDCurses -->
+					<Add directory="C:/pdcurses/wincon" />
+					<Add directory="C:/pdcurses/lib" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/ajedrez" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-std=c11" />
+					<Add option="-Wall" />
+					<Add option="-Wextra" />
+					<Add option="-pedantic" />
+					<Add directory="src" />
+					<Add directory="C:/pdcurses" />
+					<Add directory="C:/pdcurses/include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="pdcurses" />
+					<Add directory="C:/pdcurses/wincon" />
+					<Add directory="C:/pdcurses/lib" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="src/ai.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/ai.h" />
+		<Unit filename="src/board.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/board.h" />
+		<Unit filename="src/game.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/game.h" />
+		<Unit filename="src/history.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/history.h" />
+		<Unit filename="src/interface.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/interface.h" />
+		<Unit filename="src/main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/moves.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/moves.h" />
+		<Unit filename="src/pieces.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/pieces.h" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

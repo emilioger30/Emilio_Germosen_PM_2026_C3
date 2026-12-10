@@ -1,0 +1,78 @@
+# depslib dependency file v1.0
+1796941062 source:c:\users\germo\ajedrez-c-openspec\src\ai.c
+	"ai.h"
+	<limits.h>
+	<stdlib.h>
+
+1796941062 c:\users\germo\ajedrez-c-openspec\src\ai.h
+	"game.h"
+
+1796941015 c:\users\germo\ajedrez-c-openspec\src\game.h
+	"board.h"
+	"moves.h"
+	"history.h"
+	<stdbool.h>
+
+1796940860 c:\users\germo\ajedrez-c-openspec\src\board.h
+	"pieces.h"
+	<stdbool.h>
+	<stdint.h>
+
+1796940842 c:\users\germo\ajedrez-c-openspec\src\pieces.h
+	<stdbool.h>
+
+1796940868 c:\users\germo\ajedrez-c-openspec\src\moves.h
+	"board.h"
+	<stdbool.h>
+	<stddef.h>
+
+1796940981 c:\users\germo\ajedrez-c-openspec\src\history.h
+	"board.h"
+	"moves.h"
+	<stdint.h>
+	<stdbool.h>
+	<stddef.h>
+
+1796940860 source:c:\users\germo\ajedrez-c-openspec\src\board.c
+	"board.h"
+	<string.h>
+	<ctype.h>
+
+1796941027 source:c:\users\germo\ajedrez-c-openspec\src\game.c
+	<string.h>
+	<stdio.h>
+
+1796940981 source:c:\users\germo\ajedrez-c-openspec\src\history.c
+	"history.h"
+	<string.h>
+	<stdio.h>
+
+1796941159 source:c:\users\germo\ajedrez-c-openspec\src\main.c
+	"game.h"
+	"interface.h"
+
+1796941106 c:\users\germo\ajedrez-c-openspec\src\interface.h
+	"game.h"
+
+1796940960 source:c:\users\germo\ajedrez-c-openspec\src\moves.c
+	<string.h>
+	<stdio.h>
+	<ctype.h>
+
+1796940842 source:c:\users\germo\ajedrez-c-openspec\src\pieces.c
+	"pieces.h"
+
+1796941583 source:c:\users\germo\ajedrez-c-openspec\src\interface.c
+	"ai.h"
+	<curses.h>
+	<string.h>
+	<stdbool.h>
+	<ctype.h>
+
+1567616882 c:\pdcurses\curses.h
+	<stdarg.h>
+	<stddef.h>
+	<stdio.h>
+	<wchar.h>
+	<stdbool.h>
+
